@@ -22,6 +22,7 @@ class Settings(BaseSettings):
    chunk_overlap: int = Field(default=50, ge=0)
    log_level: LogLevel = LogLevel.INFO
    llm_model: str = "your-model-name"
+   embedding_model: str = "all-MiniLM-L6-v2"
    llm_api_key: SecretStr | None = None
    
    @model_validator(mode="after")
