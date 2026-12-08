@@ -18,6 +18,7 @@ class Settings(BaseSettings):
    )
    app_name: str = "rag-capstone"
    data_dir: Path = Path("data")
+   vector_store_dir: Path = Path("vector_store")
    chunk_size: int = Field(default=500, gt=0)
    chunk_overlap: int = Field(default=50, ge=0)
    log_level: LogLevel = LogLevel.INFO

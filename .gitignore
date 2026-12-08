@@ -13,3 +13,4 @@ venv/
 .idea/
 .ipynb_checkpoints/
 .DS_Store
+vector_store/
