@@ -8,4 +8,6 @@ class EmptyDocumentError(DocumentLoadError):
  """Raised when a document file contains no text."""
 class EmbeddingError(RagAppError):
     """Raised when text cannot be turned into embeddings."""
+class VectorStoreError(RagAppError):
+    """Raised when a vector store cannot be used."""
  
